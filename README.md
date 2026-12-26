@@ -42,7 +42,7 @@ To identify customer churn patterns, understand customer retention challenges, a
 
 ## 🖼️ Project Preview
 
-![Customer Churn Intelligence Dashboard](Customer_Churn_Intelligence_Dashboard.png)
+![Customer Churn Intelligence Dashboard](Customer_Churn_Intelligence_Dashboard.png.jpeg)
 
 ## 🎥 Project Demonstrations
 
@@ -57,6 +57,6 @@ Showcases the dashboard, visualizations, and key analytical insights derived fro
 ## 📁 Project Files
 
 - Original Python Jupyter Notebook (.ipynb)
-- Customer Churn project screenshot (.png)
+- Customer Churn project screenshot (.png.jpeg)
 - Jupyter Notebook demonstration video (.mp4)
 - Customer Churn dashboard demonstration video (.mp4)
